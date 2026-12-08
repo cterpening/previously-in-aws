@@ -1,0 +1,15 @@
+{
+  "show": "Previously in AWS",
+  "start": "2026-12-01",
+  "through": "2026-12-01",
+  "episodes": [
+    {
+      "date": "2026-12-01",
+      "title": "AWS Context goes GA, and Greenlight previews agent guardrails",
+      "duration": 75.781224,
+      "audio": "previously-in-aws-2026-12-01.mp3",
+      "sha256": "df20ae0df014d17973b355f3b51229c59a1ef902528fc058c362e69af639e2e1"
+    }
+  ],
+  "no_episode": []
+}

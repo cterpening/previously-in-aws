@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "title": "AWS Context goes GA, and Greenlight previews agent guardrails",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AWS. December first, twenty twenty-six. Two new ways to give AI agents better instructions, and make sure they follow them."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "AWS Context",
+      "First, AWS Context is generally available in Northern Virginia, Oregon, and Ireland. It gives your agents a shared source for business definitions and relationships. Say two teams use the word revenue differently. Instead of letting the agent guess, you can give it the definition you actually use and test that choice against real questions. Some features, including feedback-based learning, are still in preview.",
+      "AWS Context general availability announcement",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "Generally available"
+    ],
+    [
+      "AWS Greenlight",
+      "AWS Greenlight is in preview. It can help turn written policy into rules, but the important part is where the check happens. After you review and approve the rules, they can run outside the agent, where a tool action can be checked before it happens. I'd start with one policy you can test both ways: an action that should pass and one that should be blocked.",
+      "AWS Greenlight preview announcement",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "Preview"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AWS."
+    ]
+  ],
+  "duration": 75.781224,
+  "audio": "previously-in-aws-2026-12-01.mp3",
+  "sha256": "df20ae0df014d17973b355f3b51229c59a1ef902528fc058c362e69af639e2e1",
+  "script_sha": "dc5a084098126826fb813b9c3121a549f3dc5427d10c6221962083f84d75ccbf"
+}
