@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "title": "Z.ai’s GLM 5.4 comes to Amazon Bedrock",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AWS. December fourth, twenty twenty-six. Amazon Bedrock has a new model option, and the inference profile is worth checking before you try it."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "A new model for eligible customers",
+      "GLM five point four from Z dot A I is generally available on Bedrock for eligible enterprise customers. AWS lists a context window of one million tokens and multiple reasoning settings. More context isn't automatically better. If you're evaluating this model for coding, start with work you can grade and compare the result and response time at different reasoning settings.",
+      "AWS announcement: GLM 5.4 on Amazon Bedrock",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "Generally available"
+    ],
+    [
+      "Check where requests can run",
+      "AWS lists U S and Global cross-Region inference profiles for this model. Treat the profile as part of your deployment decision, not just a configuration detail. Check where requests can be processed and whether that fits your data rules before sending sensitive work. Test with non-sensitive inputs while you confirm eligibility, routing, and cost.",
+      "Bedrock launch details: cross-Region inference profiles",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "Deployment check"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AWS."
+    ]
+  ],
+  "duration": 74.553469,
+  "audio": "previously-in-aws-2026-12-04.mp3",
+  "sha256": "4311fee8aafe3dfb92cc0936c2f42caaac6e56c99946522f7f616217109f9592",
+  "script_sha": "85a2d5745d0c821abe4bf7499128cf72f26e35f3746fc043a27f1d167a54b960"
+}

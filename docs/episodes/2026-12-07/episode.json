@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "title": "A new Bedrock console and the Composer retirement watch",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AWS. December seventh, twenty twenty-six. Bedrock gets a console refresh, and Infrastructure Composer users have a standalone console deadline to check."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Bedrock refreshes its console",
+      "Amazon Bedrock rolled out a redesigned console in its commercial regions. The model catalog, Workbench testing, API guidance, and usage monitoring are easier to find together. If you're evaluating several models, compare the same prompts before changing your app. This is a console refresh around the existing runtime endpoint, not a new runtime API or an announcement about GovCloud.",
+      "Amazon Bedrock console redesign",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "Available in commercial regions"
+    ],
+    [
+      "Infrastructure Composer retirement watch",
+      "If you still use the standalone Infrastructure Composer web console, check the current deadline. An older announcement pointed to December seventh, but AWS's dedicated end-of-support notice now says December twenty-first. Existing CloudFormation stacks and saved templates are unaffected. The visual authoring tool still works in the AWS Toolkit for Visual Studio Code. Try opening a template there before you need it.",
+      "AWS Infrastructure Composer end-of-support notice",
+      "https://docs.aws.amazon.com/infrastructure-composer/latest/dg/infrastructure-composer-end-of-support.html",
+      "Retirement watch"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AWS."
+    ]
+  ],
+  "duration": 80.117551,
+  "audio": "previously-in-aws-2026-12-07.mp3",
+  "sha256": "7bee9b665e10b97ec8b721804546e175f360b1b3f83ff5698f5d23c4c35797e5",
+  "script_sha": "1c4e817a60b12afbd6961be4bd410aa18d46946562a261b158d7cb2a97cfe4a7"
+}

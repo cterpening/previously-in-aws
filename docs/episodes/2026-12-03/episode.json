@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "title": "AWS and IBM announce an Asia Pacific modernization partnership",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AWS. December third, twenty twenty-six. A short partner update from AWS and IBM, not a new AWS service or regional rollout."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "A five-year Asia Pacific partnership",
+      "AWS and IBM announced a five-year collaboration to establish a center of excellence in Asia Pacific, led from Singapore. The focus is helping organizations modernize core systems and move AI projects into production. The companies say the work will initially target industries including financial services, the public sector, automotive, and energy and utilities.",
+      "AWS and IBM Asia Pacific center announcement",
+      "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+      "Partner announcement"
+    ],
+    [
+      "What that means for operators",
+      "This is a consulting and delivery announcement, not a cloud service update. It doesn't change where Amazon Bedrock runs or tell you whether a service is approved for a regulated workload. Keep using AWS's regional documentation and your own compliance requirements when you evaluate a deployment.",
+      "Press release: scope and how organizations can engage",
+      "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+      "Scope and next steps"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AWS."
+    ]
+  ],
+  "duration": 72.829388,
+  "audio": "previously-in-aws-2026-12-03.mp3",
+  "sha256": "1b228013c7c53448480d8b65a6e33154b50ef88366a9a18c27b3f3361a046e49",
+  "script_sha": "2d187f8b5769cc80a0b2055b958543b22ab6f42366e3ba09b14b867191c168bc"
+}

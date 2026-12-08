@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "title": "Aurora previews database branches and S3 Tables replication",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AWS. December second, twenty twenty-six. Two Aurora previews tackle different jobs: testing database changes and moving operational data into a data lake."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "A branch for each migration test",
+      "Amazon Aurora PostgreSQL is previewing database branching. Changes on a branch don't modify the original database. Each branch gets its own serverless compute, and Aurora deletes it when its time to live expires. The preview is for PostgreSQL seventeen and up in Ohio, Frankfurt, and Mumbai. If you use production data for a test, check who can see it and what masking is in place.",
+      "Aurora PostgreSQL database branching preview",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "Preview"
+    ],
+    [
+      "Bring operational data into Iceberg",
+      "A separate preview continuously replicates selected Aurora PostgreSQL data into Amazon S3 Tables as Apache Iceberg tables. Aurora handles the replication, and you can pick which tables and columns are included. Start with one dashboard that needs fresher data, and exclude sensitive columns before you turn replication on.",
+      "Aurora PostgreSQL integration with Amazon S3 Tables",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "Preview"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AWS."
+    ]
+  ],
+  "duration": 75.859592,
+  "audio": "previously-in-aws-2026-12-02.mp3",
+  "sha256": "bc19a00e3be84d136e604066b20a83d09a7ebfe2d44a71149a0a25da591c7964",
+  "script_sha": "3167f2b0a3208d12122b33f18af5b555e0ba644f18f90f0c64142efa6628ea7e"
+}

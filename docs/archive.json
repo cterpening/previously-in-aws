@@ -1,7 +1,7 @@
 {
   "show": "Previously in AWS",
   "start": "2026-12-01",
-  "through": "2026-12-01",
+  "through": "2026-12-07",
   "episodes": [
     {
       "date": "2026-12-01",
@@ -9,7 +9,38 @@
       "duration": 75.781224,
       "audio": "previously-in-aws-2026-12-01.mp3",
       "sha256": "df20ae0df014d17973b355f3b51229c59a1ef902528fc058c362e69af639e2e1"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Aurora previews database branches and S3 Tables replication",
+      "duration": 75.859592,
+      "audio": "previously-in-aws-2026-12-02.mp3",
+      "sha256": "bc19a00e3be84d136e604066b20a83d09a7ebfe2d44a71149a0a25da591c7964"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AWS and IBM announce an Asia Pacific modernization partnership",
+      "duration": 72.829388,
+      "audio": "previously-in-aws-2026-12-03.mp3",
+      "sha256": "1b228013c7c53448480d8b65a6e33154b50ef88366a9a18c27b3f3361a046e49"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Z.ai\u2019s GLM 5.4 comes to Amazon Bedrock",
+      "duration": 74.553469,
+      "audio": "previously-in-aws-2026-12-04.mp3",
+      "sha256": "4311fee8aafe3dfb92cc0936c2f42caaac6e56c99946522f7f616217109f9592"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "A new Bedrock console and the Composer retirement watch",
+      "duration": 80.117551,
+      "audio": "previously-in-aws-2026-12-07.mp3",
+      "sha256": "7bee9b665e10b97ec8b721804546e175f360b1b3f83ff5698f5d23c4c35797e5"
     }
   ],
-  "no_episode": []
+  "no_episode": [
+    "2026-12-05",
+    "2026-12-06"
+  ]
 }
