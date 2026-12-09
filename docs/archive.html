@@ -14,6 +14,13 @@ h1,h2,h3{line-height:1.12}h1{font-size:clamp(3rem,6.6vw,6rem);letter-spacing:-.0
 :root{--accent:#ffcb80;--panel:#202739;--line:#45445b}.badge{color:var(--accent);background:#3d3024}.player{background:linear-gradient(137deg,#332a2a,#1b2538 72%)}.wave span{background:#9d7845}</style><style>:root{--series-accent:#ffcb80;--series-bg:#0d1522;--series-panel:#202739;--series-line:#45445b;--series-muted:#b8c6d9;--series-text:#f3f7ff}</style>
 <link rel="stylesheet" href="assets/series-layout-v1.css">
 <style id="series-archive-layout">
+.series-home #watch .series-watch-row{display:grid;grid-template-columns:8.5rem minmax(0,1fr) auto;gap:.25rem 1rem;align-items:start;padding:.7rem 0;border-bottom:1px solid var(--series-line,#304058)}
+.series-home #watch .series-watch-row[hidden]{display:none}
+.series-watch-date,.series-watch-row time{color:var(--series-muted,#adbcd4);font-size:.92rem;font-variant-numeric:tabular-nums}
+.series-watch-row small{display:block;margin-top:.2rem;color:var(--series-muted,#adbcd4);font-size:.94rem}
+.series-home #watch .series-watch-empty{margin:0;color:var(--series-muted,#adbcd4)}
+.series-home .skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:42rem){.series-home #watch .series-watch-row{grid-template-columns:minmax(0,1fr)}}
 .series-home .series-band{margin:1.35rem 0;padding:clamp(1rem,3vw,1.6rem);background:var(--series-panel,#142035);border:1px solid var(--series-line,#304058);border-radius:1rem}
 .series-home .series-band h2{margin:0 0 .3rem;font-size:clamp(1.2rem,3vw,1.6rem)}
 .series-band .series-muted{margin:.25rem 0 .85rem}
