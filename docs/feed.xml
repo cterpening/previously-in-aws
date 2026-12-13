@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>AWS confirms GovCloud support for encrypted QUIC IDs</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: AWS confirms GovCloud support for encrypted QUIC IDs. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: AWS confirms GovCloud support for encrypted QUIC IDs. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/&quot;&gt;AWS: December 11 announcement and GovCloud scope&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html&quot;&gt;AWS: QUIC ID encryption requirements and regions&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:07:48 +0000</pubDate>
       <itunes:duration>00:01:21</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Aurora DSQL point-in-time recovery and new GovCloud endpoints</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: Aurora DSQL point-in-time recovery and new GovCloud endpoints. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: Aurora DSQL point-in-time recovery and new GovCloud endpoints. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/blogs/database/protect-aurora-dsql-clusters-with-point-in-time-recovery/&quot;&gt;AWS: Protect Aurora DSQL clusters with point-in-time recovery&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/aws/aws-sdk-cpp/blob/1.11.949/CHANGELOG.md&quot;&gt;AWS SDK for C++: December 10 S3 Vectors and GovCloud connector updates&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:12:16 +0000</pubDate>
       <itunes:duration>00:02:09</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>Direct Connect maintenance signals and Secrets Manager failover</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: Direct Connect maintenance signals and Secrets Manager failover Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: Direct Connect maintenance signals and Secrets Manager failover Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/&quot;&gt;AWS Direct Connect: planned-maintenance BGP signals&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/&quot;&gt;AWS Workload Credentials Provider: Secrets Manager regional failover&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation/&quot;&gt;AWS Transform: modernization validation preview and commercial regions&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</guid>
       <pubDate>Thu, 10 Dec 2026 10:48:00 +0000</pubDate>
       <itunes:duration>00:02:18</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>Identity guardrails and a tenfold S3 Tables quota</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: Identity guardrails and a tenfold S3 Tables quota Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: Identity guardrails and a tenfold S3 Tables quota Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/&quot;&gt;AWS STS: optional controls for web identity federation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/&quot;&gt;AWS Organizations: one-time verification for account invitations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/&quot;&gt;Amazon S3 Tables: higher table-bucket quota&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</guid>
       <pubDate>Wed, 09 Dec 2026 08:05:46 +0000</pubDate>
       <itunes:duration>00:02:02</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>A new Bedrock console and the Composer retirement watch</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</link>
-      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-07/</link>
+      <description>&lt;p&gt;December 7, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-07/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/&quot;&gt;Amazon Bedrock console redesign&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.aws.amazon.com/infrastructure-composer/latest/dg/infrastructure-composer-end-of-support.html&quot;&gt;AWS Infrastructure Composer end-of-support notice&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</guid>
       <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
       <itunes:duration>00:01:20</itunes:duration>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>Z.ai’s GLM 5.4 comes to Amazon Bedrock</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</link>
-      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-04/</link>
+      <description>&lt;p&gt;December 4, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-04/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/&quot;&gt;AWS announcement: GLM 5.4 on Amazon Bedrock&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</guid>
       <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
       <itunes:duration>00:01:15</itunes:duration>
@@ -77,8 +77,8 @@
     </item>
     <item>
       <title>AWS and IBM announce an Asia Pacific modernization partnership</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</link>
-      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-03/</link>
+      <description>&lt;p&gt;December 3, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-03/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems&quot;&gt;AWS and IBM Asia Pacific center announcement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</guid>
       <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
       <itunes:duration>00:01:13</itunes:duration>
@@ -87,8 +87,8 @@
     </item>
     <item>
       <title>Aurora previews database branches and S3 Tables replication</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</link>
-      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-02/</link>
+      <description>&lt;p&gt;December 2, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-02/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/&quot;&gt;Aurora PostgreSQL database branching preview&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/&quot;&gt;Aurora PostgreSQL integration with Amazon S3 Tables&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</guid>
       <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
       <itunes:duration>00:01:16</itunes:duration>
@@ -97,8 +97,8 @@
     </item>
     <item>
       <title>AWS Context goes GA, and Greenlight previews agent guardrails</title>
-      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</link>
-      <description>December 1, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</description>
+      <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-01/</link>
+      <description>&lt;p&gt;December 1, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-01/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/&quot;&gt;AWS Context general availability announcement&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/&quot;&gt;AWS Greenlight preview announcement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</guid>
       <pubDate>Tue, 08 Dec 2026 13:38:39 +0000</pubDate>
       <itunes:duration>00:01:16</itunes:duration>
