@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in AWS</title>
+    <link>https://cterpening.github.io/previously-in-aws/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-aws/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. What changed across AWS and AWS GovCloud, who is affected, and what to check next. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in AWS</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in AWS</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-aws/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AWS confirms GovCloud support for encrypted QUIC IDs</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: AWS confirms GovCloud support for encrypted QUIC IDs. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:07:48 +0000</pubDate>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-11.mp3" length="969995" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Aurora DSQL point-in-time recovery and new GovCloud endpoints</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: Aurora DSQL point-in-time recovery and new GovCloud endpoints. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:12:16 +0000</pubDate>
+      <itunes:duration>00:02:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-10.mp3?v=9d6b2bf1e36c" length="1550374" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Direct Connect maintenance signals and Secrets Manager failover</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Direct Connect maintenance signals and Secrets Manager failover Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:48:00 +0000</pubDate>
+      <itunes:duration>00:02:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-09.mp3" length="1660082" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Identity guardrails and a tenfold S3 Tables quota</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Identity guardrails and a tenfold S3 Tables quota Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-08/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:05:46 +0000</pubDate>
+      <itunes:duration>00:02:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-08.mp3" length="1463526" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>A new Bedrock console and the Composer retirement watch</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-07/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
+      <itunes:duration>00:01:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-07.mp3" length="962202" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Z.ai’s GLM 5.4 comes to Amazon Bedrock</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-04/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
+      <itunes:duration>00:01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-04.mp3" length="895426" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>AWS and IBM announce an Asia Pacific modernization partnership</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-03/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-03.mp3" length="874740" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Aurora previews database branches and S3 Tables replication</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-02/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:42:55 +0000</pubDate>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-02.mp3" length="911104" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>AWS Context goes GA, and Greenlight previews agent guardrails</title>
+      <link>https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-01/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:38:39 +0000</pubDate>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-01.mp3" length="910122" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
