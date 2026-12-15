@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>AWS cuts disruption during managed Flink updates</title>
+  <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-14/</link>
+  <description>&lt;p&gt;AWS announced a blue-green update path for managed Flink 2.2 and later. Check a staged rollout before relying on the downtime claim.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: managed Flink update downtime - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-14/</guid>
+  <pubDate>Tue, 15 Dec 2026 08:16:47 +0000</pubDate>
+  <itunes:duration>00:01:15</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-14.mp3" length="894754" type="audio/mpeg" />
+</item>
+    <item>
       <title>AWS confirms GovCloud support for encrypted QUIC IDs</title>
       <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-11/</link>
       <description>&lt;p&gt;December 11, 2026 coverage: AWS confirms GovCloud support for encrypted QUIC IDs. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/&quot;&gt;AWS: December 11 announcement and GovCloud scope&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html&quot;&gt;AWS: QUIC ID encryption requirements and regions&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
