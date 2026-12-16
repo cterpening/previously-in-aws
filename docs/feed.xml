@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>AWS Cost Categories can now assign Bedrock spend by model</title>
+  <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-15/</link>
+  <description>&lt;p&gt;AWS added Bedrock product attributes to Cost Category rules. Test the new rules against a known workload before using them for cost allocation.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: Bedrock attributes in Cost Categories - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: Windows Fargate security bulletin - &lt;a href="https://aws.amazon.com/security/security-bulletins/2026-212-aws/"&gt;https://aws.amazon.com/security/security-bulletins/2026-212-aws/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Data Platforms - &lt;a href="https://data-platforms.previouslyinpodcasts.com/"&gt;https://data-platforms.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-15/</guid>
+  <pubDate>Wed, 16 Dec 2026 08:06:02 +0000</pubDate>
+  <itunes:duration>00:01:26</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-15.mp3" length="1038646" type="audio/mpeg" />
+</item>
+    <item>
   <title>AWS cuts disruption during managed Flink updates</title>
   <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;AWS announced a blue-green update path for managed Flink 2.2 and later. Check a staged rollout before relying on the downtime claim.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: managed Flink update downtime - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
