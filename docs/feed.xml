@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Provisioned Airflow lands in both US GovCloud regions</title>
+  <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-17/</link>
+  <description>&lt;p&gt;AWS added provisioned Amazon MWAA environments to GovCloud US-East and US-West. Serverless was already available.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: provisioned Amazon MWAA in GovCloud - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Data Platforms - &lt;a href="https://data-platforms.previouslyinpodcasts.com/"&gt;https://data-platforms.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-17/</guid>
+  <pubDate>Fri, 18 Dec 2026 08:05:20 +0000</pubDate>
+  <itunes:duration>00:01:20</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-17.mp3" length="961224" type="audio/mpeg" />
+</item>
+    <item>
   <title>Security Hub offers core capabilities at no extra charge</title>
   <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-16/</link>
   <description>&lt;p&gt;AWS now offers core findings aggregation, dashboards and automation in commercial regions where Security Hub is available. Check which services and plans you are actually enabling.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-16/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-16/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: Security Hub core capabilities at no additional cost - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Data Platforms - &lt;a href="https://data-platforms.previouslyinpodcasts.com/"&gt;https://data-platforms.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
