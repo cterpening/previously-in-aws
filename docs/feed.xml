@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Patch Watch: PHP fixes for Amazon Linux and Elastic Beanstalk</title>
+  <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-17-follow-up/</link>
+  <description>&lt;p&gt;AWS published a PHP patch advisory on December 17. The updated Beanstalk platform is listed for Amazon Linux 2023; verify what your environments actually run.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-17-follow-up/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-17-follow-up/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS security bulletin: December 17 PHP security releases - &lt;a href="https://aws.amazon.com/security/security-bulletins/2026-232-aws/"&gt;https://aws.amazon.com/security/security-bulletins/2026-232-aws/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Elastic Beanstalk PHP platform history - &lt;a href="https://docs.aws.amazon.com/elasticbeanstalk/latest/platforms/platform-history-php.html"&gt;https://docs.aws.amazon.com/elasticbeanstalk/latest/platforms/platform-history-php.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-aws/episodes/2026-12-17-follow-up/</guid>
+  <pubDate>Fri, 18 Dec 2026 09:43:07 +0000</pubDate>
+  <itunes:duration>00:01:26</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-aws/assets/previously-in-aws-2026-12-17-follow-up.mp3" length="1033883" type="audio/mpeg" />
+</item>
+    <item>
   <title>Provisioned Airflow lands in both US GovCloud regions</title>
   <link>https://aws.previouslyinpodcasts.com/episodes/2026-12-17/</link>
   <description>&lt;p&gt;AWS added provisioned Amazon MWAA environments to GovCloud US-East and US-West. Serverless was already available.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://aws.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://aws.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;AWS: provisioned Amazon MWAA in GovCloud - &lt;a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/"&gt;https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Data Platforms - &lt;a href="https://data-platforms.previouslyinpodcasts.com/"&gt;https://data-platforms.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
